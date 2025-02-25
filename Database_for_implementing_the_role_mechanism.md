@@ -122,5 +122,6 @@ get_personal_stat & login & number → stat & login & task_1 & task_2 & task_3 &
 </pre>
 </details>
 </ul>
+<hr>
 <p>by <b>Ilya</b> wiki version by <b>whynotfu</b></p>
-<a href= ""><p>Link to docs version of this file by <b>Ilya</b></p></a>
+<a href= "https://docs.google.com/document/d/1gO6Yh2V4_knd8jhQvtMze9vzaqeWeUQspR_9x71TU4w/edit?tab=t.0"><p>Link to docs version of this file by <b>Ilya</b></p></a>
