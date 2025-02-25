@@ -86,11 +86,11 @@
 <ul>
   <li><p>Администратор может просмотреть статистику <b>всех пользователей по всем заданиям</b></p></li>
 <pre>
-<p>get_all_stat → stat & <b>login_1</b> & task_1 & task_2 & task_3 & task_4 & task_5</p>
-               <p>stat & <b>login_2</b> & task_1 & task_2 & task_3 & task_4 & task_5</p>
-               <p>stat & <b>login_3</b> & task_1 & task_2 & task_3 & task_4 & task_5</p>
+get_all_stat → stat & <b>login_1</b> & task_1 & task_2 & task_3 & task_4 & task_5
+               stat & <b>login_2</b> & task_1 & task_2 & task_3 & task_4 & task_5
+               stat & <b>login_3</b> & task_1 & task_2 & task_3 & task_4 & task_5
                ...................................................
-               </p>stat & <b>login_n</b> & task_1 & task_2 & task_3 & task_4 & task_5 </p>
+               stat & <b>login_n</b> & task_1 & task_2 & task_3 & task_4 & task_5
 </pre>
 </ul>
 <p>by <b>Ilya</b> wiki version by <b>whynotfu</b></p>
