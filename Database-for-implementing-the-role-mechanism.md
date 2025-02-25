@@ -15,17 +15,39 @@
   <tr>
     <td> 
          <p>логин пользователя </p>
-         <p></p>
-         <p></p>
          <p>(text) </p>
     </td>
-    <td>Row 1, Col 2</td>
-    <td>Row 1, Col 3</td>
-    <td>Row 1, Col 4</td>
-    <td>Row 1, Col 5</td>
-    <td>Row 1, Col 6</td><td>Row 1, Col 1</td>
-    <td>Row 1, Col 7</td>
-    <td>Row 1, Col 8</td>
-    <td>Row 1, Col 8</td>
+    <td>
+         <p>пароль пользователя </p>
+         <p>(text) </p>
+    </td>
+    <td>
+         <p>роль пользователь/админ</p>
+         <p>(text) </p>
+    </td>
+    <td>
+         <p>статистика по заданию №1</p>
+         <p>(bool) или (number) ?</p>
+    </td>
+    <td>
+         <p>статистика по заданию №2</p>
+         <p>(bool) или (number) ?</p>
+    </td>
+    <td>
+         <p>статистика по заданию №3</p>
+         <p>(bool) или(number) ?</p>
+     </td>
+    <td>
+         <p>статистика по заданию №4</p>
+         <p>(bool) или (number) ?</p>
+   </td>
+    <td>
+         <p>статистика по заданию №5</p>
+         <p>(bool) или (number) ?</p>
+    </td>
+    <td>
+         <p>проверка прошел ли пользователь авторизацию (для безопасности)</p>
+         <p>(bool)</p>
+    </td>
   </tr>
 </table>
