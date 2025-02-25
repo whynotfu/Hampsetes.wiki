@@ -2,18 +2,32 @@
 
 <table>
   <tr>
-    <th>Header 1</th>
-    <th>Header 2</th>
-    <th>Header 3</th>
+    <th><b>login</b></th>
+    <th><b>password</b></th>
+    <th><b>role</b></th>
+    <th><b>task_1</b></th>
+    <th><b>task_2</b></th>
+    <th><b>task_3</b></th>
+    <th><b>taask_4</b></th>
+    <th><b>task_5</b></th>
+    <th><b>is_auth</b></th>
   </tr>
   <tr>
-    <td>Row 1, Col 1</td>
+    <td>логин пользователя
+
+
+
+
+
+(text)
+</td>
     <td>Row 1, Col 2</td>
     <td>Row 1, Col 3</td>
-  </tr>
-  <tr>
-    <td>Row 2, Col 1</td>
-    <td>Row 2, Col 2</td>
-    <td>Row 2, Col 3</td>
+    <td>Row 1, Col 4</td>
+    <td>Row 1, Col 5</td>
+    <td>Row 1, Col 6</td><td>Row 1, Col 1</td>
+    <td>Row 1, Col 7</td>
+    <td>Row 1, Col 8</td>
+    <td>Row 1, Col 8</td>
   </tr>
 </table>
