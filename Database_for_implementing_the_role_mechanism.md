@@ -73,6 +73,13 @@
 </table>
 <details>
  <summary>Ответ сервера при авторизации</summary>
+<pre>
+auth & login & password → auth - (ошибка авторизации)
+                        → auth + log + user (авторизован пользователь)
+                        → auth + log + admin (авторизован админ)
+
+</pre>
+
 </details>
 <details>
 <summary>Ответ сервера при регистрации</summary>
@@ -82,7 +89,7 @@
 <summary>Функции пользователя</summary>
 <ul>
   <li><p>Пользователь может просмотреть <b>свою статистику </b> по всем заданиям</p></li>
-  <pre>get_my_stat —> stat & task_1 & task_2 & task_3 & task_4 & task_5</pre>
+  <pre>get_my_stat → stat & task_1 & task_2 & task_3 & task_4 & task_5</pre>
 </ul>
 </details>
 
