@@ -80,7 +80,7 @@
 <summary>Функции пользователя</summary>
 <ul>
   <li><p>Пользователь может просмотреть <b>свою статистику </b> по всем заданиям</p></li>
-  <p>get_my_stat —> stat & task_1 & task_2 & task_3 & task_4 & task_5</p>
+  <pre>get_my_stat —> stat & task_1 & task_2 & task_3 & task_4 & task_5</pre>
 </ul>
 </details>
 
