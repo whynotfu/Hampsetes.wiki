@@ -1,1 +1,3 @@
-Here we will display all ours updates 😄 
+<h1>Наши обновлени: </h1>
+<hr>
+<h2></h2>
