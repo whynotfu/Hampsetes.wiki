@@ -13,14 +13,7 @@
     <th><b>is_auth</b></th>
   </tr>
   <tr>
-    <td>логин пользователя
-
-
-
-
-
-(text)
-</td>
+    <td> логин пользователя \n \n \n\n(text) </td>
     <td>Row 1, Col 2</td>
     <td>Row 1, Col 3</td>
     <td>Row 1, Col 4</td>
