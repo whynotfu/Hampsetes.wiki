@@ -1,4 +1,7 @@
 * [🏠 Главная](Home)
 * [📊 База данных для осуществления механизма ролей](Database_for_implementing_the_role_mechanism)
-   * [Ответ сервера при авторизации](Database_for_implementing_the_role_mechanism#Ответ-сервера-при-авторизации)
+   * [🔒 Ответ сервера при авторизации ](Database_for_implementing_the_role_mechanism#Ответ-сервера-при-авторизации)
+   * [🔒 Ответ сервера при регистрации ](Database_for_implementing_the_role_mechanism#Ответ-сервера-при-регистрации)
+   * [🔒 Функции пользователя](Database_for_implementing_the_role_mechanism#Функции-пользователя)
+   * [🔒 Функции админа](Database_for_implementing_the_role_mechanism#Функции-админа)
 * [📄 Обновления](Updates)
