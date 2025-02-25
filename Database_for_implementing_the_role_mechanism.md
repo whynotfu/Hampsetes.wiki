@@ -72,7 +72,7 @@
   </tr>
 </table>
 <details>
-### <summary><h2>Ответ сервера при авторизации</h3></summary>
+ <summary>Ответ сервера при авторизации</summary>
 </details>
 <details>
 <summary>Ответ сервера при регистрации</summary>
