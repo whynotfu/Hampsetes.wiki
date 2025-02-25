@@ -5,10 +5,11 @@
 
 ![image](https://github.com/user-attachments/assets/ffa265cd-3d1f-4ed3-aaab-c07be5069350)
 
-</li><li>Был добавлен раздел "База данных для осуществления механизма ролей"
+сделано <a href="https://github.com/whynotfu">whynotfu</a></li><li>Был добавлен раздел "База данных для осуществления механизма ролей"
 
 ![image](https://github.com/user-attachments/assets/c235eb0c-66f0-4e72-89ea-547d1dc52c97)
 
+сделано <a href="https://github.com/Ilyaaa-a">Ильей</a> опубликовано <a href="https://github.com/whynotfu">whynotfu</a>
 </li></ul></li></ul>
 
 
