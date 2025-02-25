@@ -79,7 +79,7 @@
 <h2>Функции пользователя</h3>
 <ul>
   <li>Пользователь может просмотреть <b>свою статистику </b> по всем заданиям</li>
-  <p>get_my_stat —> stat & task_1 & task_2 & task_3 & task_4 & task_5</p>
+  get_my_stat —> stat & task_1 & task_2 & task_3 & task_4 & task_5
 </ul>
 
 <h2>Функции админа </h3>
@@ -93,5 +93,5 @@ get_all_stat → stat & <b>login_1</b> & task_1 & task_2 & task_3 & task_4 & tas
                stat & <b>login_n</b> & task_1 & task_2 & task_3 & task_4 & task_5
 </pre>
 </ul>
-<p>by <b>Ilya</b> wiki version by <b>whynotfu</b></p>
+by <b>Ilya</b> wiki version by <b>whynotfu</b>
 <a href= "">Link to docs version of this file by <b>Ilya</b></a>
