@@ -78,20 +78,20 @@
 
 <h2>Функции пользователя</h3>
 <ul>
-  <li>Пользователь может просмотреть <b>свою статистику </b> по всем заданиям</li>
-  get_my_stat —> stat & task_1 & task_2 & task_3 & task_4 & task_5
+  <li><p>Пользователь может просмотреть <b>свою статистику </b> по всем заданиям</p></li>
+  <p>get_my_stat —> stat & task_1 & task_2 & task_3 & task_4 & task_5</p>
 </ul>
 
 <h2>Функции админа </h3>
 <ul>
-  <li>Администратор может просмотреть статистику <b>всех пользователей по всем заданиям</b></li>
+  <li><p>Администратор может просмотреть статистику <b>всех пользователей по всем заданиям</b></p></li>
 <pre>
-get_all_stat → stat & <b>login_1</b> & task_1 & task_2 & task_3 & task_4 & task_5
-               stat & <b>login_2</b> & task_1 & task_2 & task_3 & task_4 & task_5
-               stat & <b>login_3</b> & task_1 & task_2 & task_3 & task_4 & task_5
+<p>get_all_stat → stat & <b>login_1</b> & task_1 & task_2 & task_3 & task_4 & task_5</p>
+               <p>stat & <b>login_2</b> & task_1 & task_2 & task_3 & task_4 & task_5</p>
+               <p>stat & <b>login_3</b> & task_1 & task_2 & task_3 & task_4 & task_5</p>
                ...................................................
-               stat & <b>login_n</b> & task_1 & task_2 & task_3 & task_4 & task_5
+               </p>stat & <b>login_n</b> & task_1 & task_2 & task_3 & task_4 & task_5 </p>
 </pre>
 </ul>
-by <b>Ilya</b> wiki version by <b>whynotfu</b>
-<a href= "">Link to docs version of this file by <b>Ilya</b></a>
+<p>by <b>Ilya</b> wiki version by <b>whynotfu</b></p>
+<a href= ""><p>Link to docs version of this file by <b>Ilya</b></p></a>
