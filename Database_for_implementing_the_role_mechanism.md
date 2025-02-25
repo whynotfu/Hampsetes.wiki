@@ -71,7 +71,9 @@
     </td>
   </tr>
 </table>
-<h2>Ответ сервера при авторизации</h3>
+<details>
+<summary><h2>Ответ сервера при авторизации</h3></summary>
+</details>
 <details>
 <summary>Ответ сервера при регистрации</summary>
 
@@ -87,7 +89,7 @@
 <details>
 <summary>Функции админа</summary>
 <ul>
-  <li><p>Администратор может просмотреть статистику <b>всех пользователей по всем заданиям</b></p></li>
+  ### <li><p>Администратор может просмотреть статистику <b>всех пользователей по всем заданиям</b></p></li>
 <pre>
 get_all_stat → stat & <b>login_1</b> & task_1 & task_2 & task_3 & task_4 & task_5
                stat & <b>login_2</b> & task_1 & task_2 & task_3 & task_4 & task_5
