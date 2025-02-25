@@ -72,15 +72,17 @@
   </tr>
 </table>
 <h2>Ответ сервера при авторизации</h3>
+<details>
+<summary>Ответ сервера при регистрации</summary>
 
-<h2>Ответ сервера при регистрации</h3>
-
-
-<h2>Функции пользователя</h3>
+</details>
+<details>
+<summary>Функции пользователя</summary>
 <ul>
   <li><p>Пользователь может просмотреть <b>свою статистику </b> по всем заданиям</p></li>
   <p>get_my_stat —> stat & task_1 & task_2 & task_3 & task_4 & task_5</p>
 </ul>
+</details>
 
 <details>
 <summary>Функции админа</summary>
