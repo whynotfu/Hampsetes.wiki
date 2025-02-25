@@ -82,7 +82,8 @@
   <p>get_my_stat —> stat & task_1 & task_2 & task_3 & task_4 & task_5</p>
 </ul>
 
-<h2>Функции админа </h3>
+<details>
+<summary>Функции пользователя</summary>
 <ul>
   <li><p>Администратор может просмотреть статистику <b>всех пользователей по всем заданиям</b></p></li>
 <pre>
@@ -92,6 +93,7 @@ get_all_stat → stat & <b>login_1</b> & task_1 & task_2 & task_3 & task_4 & tas
                ...................................................
                stat & <b>login_n</b> & task_1 & task_2 & task_3 & task_4 & task_5
 </pre>
+</details>
 </ul>
 <p>by <b>Ilya</b> wiki version by <b>whynotfu</b></p>
 <a href= ""><p>Link to docs version of this file by <b>Ilya</b></p></a>
