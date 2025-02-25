@@ -83,6 +83,10 @@ auth & login & password → auth - (ошибка авторизации)
 </details>
 <details>
 <summary>Ответ сервера при регистрации</summary>
+<pre>
+reg & login & password → reg + (удачная регистрация)
+                       → reg - (ошибка при регистрации, например, такой логин уже существует)
+</pre>
 
 </details>
 <details>
@@ -103,6 +107,18 @@ get_all_stat → stat & <b>login_1</b> & task_1 & task_2 & task_3 & task_4 & tas
                stat & <b>login_3</b> & task_1 & task_2 & task_3 & task_4 & task_5
                ...................................................
                stat & <b>login_n</b> & task_1 & task_2 & task_3 & task_4 & task_5
+</pre>
+<ul>
+  <li><p>Администратор может просмотреть статистику <b> определенного пользователя (зная его логин) по всем заданиям</b></p></li>
+</ul> 
+  <pre>
+   get_personal_stat & login → stat & login & task_1 & task_2 & task_3 & task_4 & task_5 
+  </pre>
+<ul>
+  <li><p>Администратор может просмотреть статистику <b> определенного пользователя (зная его логин) по определенному заданию<b></p></li>
+</ul> 
+<pre>
+get_personal_stat & login & number → stat & login & task_1 & task_2 & task_3 & task_4 & task_5 
 </pre>
 </details>
 </ul>
