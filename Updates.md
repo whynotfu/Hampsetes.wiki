@@ -1,6 +1,25 @@
 <h1>Наши обновлени: </h1>
 <hr>
+<h2>26.02.2025</h2>
+<ul><li><u>Изменения в гите:</u><ul><li>Были добавлены ТЗ разбитые на 5 частей для создания самого приложения
+
+![image](https://github.com/user-attachments/assets/7fa57398-1594-4694-b2e3-f9334d4bf3f7)
+
+сделано <a href="https://github.com/whynotfu">whynotfu</a>
+</li></ul>
+<li>
+Первая версия приложения: 
+
+![image](https://github.com/user-attachments/assets/efc875aa-aaec-43a3-8b51-757429ce7843)
+
+сделано <a href="https://github.com/w0drs">Димой</a>
+</li>
+</ul>
+
+<hr>
 <h2>25.02.2025</h2>
+
+
 <ul><li><u>Изменения в вики:</u><ul><li>Была добавлена боковая навигация 
 
 ![image](https://github.com/user-attachments/assets/ffa265cd-3d1f-4ed3-aaab-c07be5069350)
