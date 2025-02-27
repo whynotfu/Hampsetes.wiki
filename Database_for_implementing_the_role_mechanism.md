@@ -96,3 +96,6 @@ get_personal_stat & login —> stat & login & balance & total_bets & total_wins
 add_money & login 
   </pre>
 </details>
+
+<p>by <b>Ilya</b> wiki version by <b>whynotfu</b></p>
+<a href= "https://docs.google.com/document/d/1gO6Yh2V4_knd8jhQvtMze9vzaqeWeUQspR_9x71TU4w/edit?tab=t.0"><p>Link to docs version of this file by <b>Ilya</b></p></a>
