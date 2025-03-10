@@ -19,7 +19,6 @@
 
 сделано <a href="https://github.com/whynotfu">whynotfu</a>
 </li></ul>
-<li>
 <li><u>usercase & диаграмма классов добавлены</u><ul><li> Были добавлены <a href="">wiki </a>
 
 
