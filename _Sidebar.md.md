@@ -5,3 +5,4 @@
    * [🔒 Функции пользователя](Database_for_implementing_the_role_mechanism#Функции-пользователя)
    * [🔒 Функции админа](Database_for_implementing_the_role_mechanism#Функции-админа)
 * [📄 Обновления](Updates)
+* [💻 Сервер](Server)
