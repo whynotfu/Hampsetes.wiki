@@ -4,4 +4,4 @@
 
 ![image](https://github.com/user-attachments/assets/884530ed-4d9a-4438-8b75-ff5be5353546)
 
-Сделано <a src ="https://github.com/alexanderkreidich">  Александром</a>
+Сделано <a href="https://github.com/alexanderkreidich">  Александром</a>
