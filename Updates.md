@@ -1,4 +1,57 @@
 <h1>Наши обновлени: </h1>
+
+
+<hr>
+<h2>10.04.2025</h2>
+<ul>
+<li>
+ВСЕ СДЛЕЛАЛИ!!!!!!
+
+сделано <a href="https://github.com/w0drs">Димой</a> <a href="https://github.com/whynotfu">whynotfu</a> <a href="https://github.com/PiuiP">Алиной</a> <a href="https://github.com/Ilyaaa-a">Ильей</a> <a href="https://github.com/https://github.com/alexanderkreidich">Сашей</a>
+
+</li>
+<hr>
+<h2>10.04.2025</h2>
+<ul>
+<li>
+Функции для админа (клиент + сервер)
+
+![image](https://github.com/user-attachments/assets/5ea967f9-4d87-40a1-b94f-1eed7d6c223a)
+
+![image](https://github.com/user-attachments/assets/d98888c6-dcba-42b3-bb5d-db9e63d16cc5)
+
+![image](https://github.com/user-attachments/assets/3650ac57-3741-4a54-b9ef-172bd6cd6a89)
+
+Сделано <a href="https://github.com/Ilyaaa-a">Ильей</a>
+
+</li>
+</ul>
+
+<hr>
+<h2>25.03.2025</h2>
+<ul>
+<li>
+
+Полностью функционирующее БД и Сервер 
+
+сделано <a href="https://github.com/PiuiP">Алиной</a>
+</li>
+</ul>
+<ul>
+<li>
+Готов оконный интерфейс и сделаны все мини игры 
+
+![image](https://github.com/user-attachments/assets/37d4dee3-d04b-4b3e-b00d-971bb2081828)
+
+![image](https://github.com/user-attachments/assets/dab4ca17-50aa-4770-a8dd-d62bc6d6c6b9)
+
+
+
+сделано <a href="https://github.com/w0drs">Димой</a> <a href="https://github.com/whynotfu">whynotfu</a> <a href="https://github.com/PiuiP">Алиной</a> <a href="https://github.com/Ilyaaa-a">Ильей</a> <a href="https://github.com/https://github.com/alexanderkreidich">Сашей</a>
+</li>
+</ul>
+
+
 <hr>
 <h2>6.03.2025</h2>
 <ul>
