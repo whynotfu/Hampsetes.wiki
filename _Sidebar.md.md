@@ -6,4 +6,5 @@
    * [🔒 Функции админа](Database_for_implementing_the_role_mechanism#Функции-админа)
 * [📄 Обновления](Updates)
 * [🧠 Ветки](Branches)
+* [Стратегия тестирования](Testing_Strategy)
 * [📊 Диаграммы](Diograms)
