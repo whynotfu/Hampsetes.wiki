@@ -8,3 +8,4 @@
 - 📄 [Обновления](https://github.com/whynotfu/Hampsetes/wiki/Updates)
 - 🧠 [Ветки](https://github.com/whynotfu/Hampsetes/wiki/Branches)
 - 📊 [Диаграммы!](https://github.com/whynotfu/Hampsetes/wiki/Diograms)
+🎰 🎰 🎰 
